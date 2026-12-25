@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roasting Cat 😼</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #141414, #292929);
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            padding: 35px 25px;
+            background: #202020;
+            border: 1px solid #444;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 35px #0008;
+        }
+
+        .cat {
+            font-size: 110px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        h1 {
+            color: #ff9d00;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #aaa;
+        }
+
+        .speech {
+            background: #333;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px 0;
+            min-height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+        }
+
+        button {
+            background: #ff9500;
+            color: #171717;
+            border: none;
+            border-radius: 10px;
+            padding: 15px 25px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #ffc04d;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #777;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="cat" id="cat">😼</div>
+
+        <h1>THE ROASTING CAT</h1>
+
+        <p class="subtitle">
+            Warning: This cat has zero respect.
+        </p>
+
+        <div class="speech" id="roast">
+            You're here again? Get a life. 💀
+        </div>
+
+        <button onclick="roastMe()">
+            ROAST ME 🔥
+        </button>
+
+        <footer>
+            Powered by pure feline disrespect.
+        </footer>
+
+    </div>
+
+    <script>
+        const insults = [
+            "Your Wi-Fi has more connections than you.",
+            "Even Google can't find your potential.",
+            "Your brain is still buffering...",
+            "I've seen smarter potatoes.",
+            "404: Common sense not found.",
+            "Your alarm clock has officially given up.",
+            "Even a loading screen has more progress.",
+            "You're not the main character. You're the loading screen.",
+            "Your ideas need a software update.",
+            "I would explain it, but I left my crayons at home.",
+            "You're proof that evolution has a sense of humor.",
+            "My nine lives are more productive than yours."
+        ];
+
+        function roastMe() {
+            const random = Math.floor(
+                Math.random() * insults.length
+            );
+
+            document.getElementById("roast").innerText =
+                insults[random];
+
+            const cat = document.getElementById("cat");
+            cat.innerText = "😾";
+
+            setTimeout(() => {
+                cat.innerText = "😼";
+            }, 700);
+        }
+    </script>
+
+</body>
+</html>
